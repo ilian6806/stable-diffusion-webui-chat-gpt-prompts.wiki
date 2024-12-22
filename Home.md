@@ -14,6 +14,6 @@ This extension is for AUTOMATIC1111's [Stable Diffusion web UI](https://github.c
 
 * Use *Install from URL* option with this repo URL.
 * Get your API Keys:
-  * [OpenAI] (https://github.com/ilian6806/stable-diffusion-webui-chat-gpt-prompts/wiki/OpenAI-API-key)(Required)
-  * [DeepL] (https://github.com/ilian6806/stable-diffusion-webui-chat-gpt-prompts/wiki/DeepL-API-key) (Optional)
+  * [OpenAI](https://github.com/ilian6806/stable-diffusion-webui-chat-gpt-prompts/wiki/OpenAI-API-key) (Required)
+  * [DeepL](https://github.com/ilian6806/stable-diffusion-webui-chat-gpt-prompts/wiki/DeepL-API-key) (Optional)
 * Set your API keys in extension settings.
