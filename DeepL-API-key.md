@@ -15,7 +15,7 @@ Follow these steps to obtain your DeepL API key for use in your projects:
 - Done. You have a 500k characters limit per month with the free subscription.
 
 ## 2. Subscribe to a Plan
-- Navigate to the [DeepL API pricing page](https://www.deepl.com/pro-api).
+- Navigate to the [DeepL API pricing page](https://www.deepl.com/en/pro/change-plan#developer).
 - Choose a plan that suits your needs (e.g., Free or Pro plans).
 - Complete the subscription process.
 
