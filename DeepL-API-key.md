@@ -31,12 +31,17 @@ Follow these steps to obtain your DeepL API key for use in your projects:
 
 ## 5. Test Your API Key
 - Use tools like `curl` or your programming environment to verify the key:
-  ```bash
-  curl -X POST "https://api.deepl.com/v2/translate" \
-  -d auth_key=YOUR_API_KEY \
-  -d "text=Hello, world!" \
-  -d "target_lang=DE"
-  ```
+```bash
+curl -X POST 'https://api.deepl.com/v2/translate' \
+--header 'Authorization: DeepL-Auth-Key [yourAuthKey]' \
+--header 'Content-Type: application/json' \
+--data '{
+  "text": [
+    "Hello, world!"
+  ],
+  "target_lang": "DE"
+}'
+```
 
 ## 6. Secure Your API Key
 - **Do not expose your API key publicly**, such as in GitHub repositories.
