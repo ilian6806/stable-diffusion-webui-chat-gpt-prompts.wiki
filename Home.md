@@ -4,11 +4,11 @@ This extension is for AUTOMATIC1111's [Stable Diffusion web UI](https://github.c
 
 ### Capabilities
 
-* Generate SD prompts variations with ChatGPT
-* Optionally translate the prompt from another language with DeepL
-* Optionally use a custom ChatGPT model
-* Optionally use custom ChatGPT instructions
-* UI state is preserved across page reloads
+* Generate SD prompts variations with ChatGPT.
+* Optionally translate the prompt from another language with DeepL.
+* Optionally use a custom ChatGPT model.
+* Optionally use custom ChatGPT instructions.
+* UI state is preserved across page reloads.
 
 ### Install
 
@@ -17,3 +17,7 @@ This extension is for AUTOMATIC1111's [Stable Diffusion web UI](https://github.c
   * [OpenAI](https://github.com/ilian6806/stable-diffusion-webui-chat-gpt-prompts/wiki/OpenAI-API-key) (Required)
   * [DeepL](https://github.com/ilian6806/stable-diffusion-webui-chat-gpt-prompts/wiki/DeepL-API-key) (Optional)
 * Set your API keys in extension settings.
+
+### Free trials
+* OpenAI - first $5.
+* DeepL - first 500 000 characters.
